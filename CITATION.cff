@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Vedic Astrology 100,000-Chart Empirical Datasets (NASA JPL DE440s + Lahiri)"
+message: "If you use these datasets or statistics, please cite KundliGhar as below."
+type: dataset
+authors:
+  - name: "KundliGhar"
+    website: "https://kundlighar.com"
+    email: "kundlighar@gmail.com"
+url: "https://kundlighar.com/guides"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-04"
+keywords:
+  - vedic-astrology
+  - jyotish
+  - manglik-dosha
+  - kundli-milan
+  - ashtakoota
+  - vedic-yogas
+  - jpl-de440s
+  - lahiri-ayanamsa
+  - india

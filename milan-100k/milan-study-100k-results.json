@@ -1,0 +1,130 @@
+{
+  "sample_pairs": 100000,
+  "charts_sampled": 200000,
+  "years": "1970-2005",
+  "cities": [
+    "Delhi",
+    "Mumbai",
+    "Kolkata",
+    "Chennai",
+    "Lucknow",
+    "Jaipur",
+    "Patna",
+    "Ahmedabad"
+  ],
+  "seed": 20261204,
+  "verified_against_engine_milan_match": 50,
+  "elapsed_seconds": 70.32,
+  "guna_score": {
+    "mean": 20.73,
+    "median": 21.0,
+    "std": 6.05,
+    "min": 2.5,
+    "max": 36.0,
+    "p10": 12.5,
+    "p25": 16.5,
+    "p75": 25.5,
+    "p90": 28.0,
+    "buckets_pct": {
+      "lt_18": 30.76,
+      "18_to_24_5": 38.47,
+      "25_to_32_5": 29.36,
+      "33_to_36": 1.4
+    },
+    "buckets_count": {
+      "lt_18": 30762,
+      "18_to_24_5": 38472,
+      "25_to_32_5": 29362,
+      "33_to_36": 1404
+    },
+    "pass_18_plus_pct": 69.24,
+    "pass_25_plus_pct": 30.77,
+    "exact_36_count": 60,
+    "exact_36_pct": 0.06
+  },
+  "koota_averages": {
+    "varna": {
+      "max": 1.0,
+      "mean": 0.63,
+      "full_pct": 62.61,
+      "zero_pct": 37.39
+    },
+    "vashya": {
+      "max": 2.0,
+      "mean": 1.06,
+      "full_pct": 25.92,
+      "zero_pct": 11.73
+    },
+    "tara": {
+      "max": 3.0,
+      "mean": 2.0,
+      "full_pct": 33.38,
+      "zero_pct": 0.0
+    },
+    "yoni": {
+      "max": 4.0,
+      "mean": 1.89,
+      "full_pct": 7.34,
+      "zero_pct": 7.07
+    },
+    "graha_maitri": {
+      "max": 5.0,
+      "mean": 3.0,
+      "full_pct": 38.78,
+      "zero_pct": 5.54
+    },
+    "gana": {
+      "max": 6.0,
+      "mean": 3.34,
+      "full_pct": 44.65,
+      "zero_pct": 33.34
+    },
+    "bhakoot": {
+      "max": 7.0,
+      "mean": 3.49,
+      "full_pct": 49.84,
+      "zero_pct": 50.16
+    },
+    "nadi": {
+      "max": 8.0,
+      "mean": 5.33,
+      "full_pct": 66.62,
+      "zero_pct": 33.38
+    }
+  },
+  "nadi_dosha": {
+    "raw_count": 33376,
+    "raw_pct": 33.38,
+    "cancelled_count": 1748,
+    "cancelled_of_raw_pct": 5.24,
+    "cancelled_of_all_pairs_pct": 1.75,
+    "stays_nadi_dosha_pct": 31.63,
+    "rule_same_rashi_diff_nak_of_raw_pct": 3.71,
+    "rule_same_nak_diff_rashi_of_raw_pct": 1.53
+  },
+  "bhakoot_dosha": {
+    "raw_count": 50156,
+    "raw_pct": 50.16,
+    "type_2_12_pct": 16.66,
+    "type_5_9_pct": 16.95,
+    "type_6_8_pct": 16.55,
+    "cancelled_count": 23719,
+    "cancelled_of_raw_pct": 47.29,
+    "cancelled_of_all_pairs_pct": 23.72,
+    "stays_bhakoot_dosha_pct": 26.44,
+    "rule_same_rashi_lord_of_raw_pct": 8.24,
+    "rule_rashi_lords_friends_of_raw_pct": 39.05
+  },
+  "manglik_and_combined": {
+    "individual_raw_manglik_pct": 75.03,
+    "individual_stays_manglik_pct": 35.16,
+    "pair_both_non_manglik_pct": 42.02,
+    "pair_both_manglik_dosha_samya_pct": 12.34,
+    "pair_manglik_balanced_pct": 54.35,
+    "pass_18_and_manglik_balanced_pct": 37.56,
+    "pass_25_and_manglik_balanced_pct": 16.73,
+    "pass_18_and_manglik_balanced_and_no_nadi_dosha_pct": 32.04,
+    "pass_18_and_manglik_balanced_and_no_nadi_or_bhakoot_pct": 25.58,
+    "pass_18_and_raw_manglik_balanced_no_raw_doshas_pct": 19.52
+  }
+}
